@@ -40,7 +40,20 @@ Developed a customized product detail page based on the provided HTML design, in
   <td width="48%">
   <img src="Product - Simple.png"  alt="Product - Simple"></td>
   <td width="48%">
-    **01. Custom Product Detail Page**
+    **01. Optional Product Add-ons**
+    
+    - Repot My Plant ($5) – Yes / No.
+    - Gift Wrap ($2) – Yes / No.
+    - Include a Gift Card (Free) – Yes / No.
+    - Optional selections associated with the product.
+  </td>
+  </tr>
+  <tr>
+  <td width="48%">
+  <img src="Product - Style Plant.png"  alt="Product - Simple"></td>
+  <td width="48%">
+    **02. Custom Product Detail Page**
+    
     - Custom product page design.
     - Separate plant and planter selections.
     - Customized pricing for plants and planters.
@@ -48,10 +61,20 @@ Developed a customized product detail page based on the provided HTML design, in
     - Dynamic product information and pricing.
   </td>
   </tr>
-  <div align="center">
-  <img src="Product - Style Plant.png" width="33%" alt="Product - Style Plant">
-  <img src="Product - Gift.png" width="33%" alt="Product - Gift">
-</div>
+  <tr>
+  <td width="48%">
+  <img src="Product - Gift.png"  alt="Product - Simple"></td>
+  <td width="48%">
+   **03. Gift Card Product & Customization**
+    
+  - Integrated Ultimate Gift Cards for WooCommerce plugin.
+  - Customized gift card form.
+  - Sender name and email.
+  - Receiver name and email.
+  - Personalized gift message.
+  </td>
+  </tr>
+</table>
 
 **Key Features:**
 
