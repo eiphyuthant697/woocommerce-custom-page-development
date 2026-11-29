@@ -36,7 +36,7 @@ The product detail page included customized product pricing for plants and plant
 Developed a customized product detail page based on the provided HTML design, including product-specific pricing and optional add-on selections.
 
 <p align="center">
-  <img src="Product - Simpled.png" width="33%">
+  <img src="Product - Simple.png" width="33%">
   <img src="Product - Style Plant.png" width="33%">
   <img src="Product - Gift.png" width="33%">
 </p>
