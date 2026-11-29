@@ -76,9 +76,6 @@ Developed a customized product detail page based on the provided HTML design, in
       <ul>
         <li>Integrated Ultimate Gift Cards for WooCommerce plugin.</li>
         <li>Customized gift card form.</li>
-        <li>Sender name and email.</li>
-        <li>Receiver name and email.</li>
-        <li>Personalized gift message.</li>
         <li>Customized plugin functionality through functions.php.</li>
       </ul>
     </td>
