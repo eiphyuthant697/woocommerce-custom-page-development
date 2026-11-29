@@ -106,13 +106,23 @@ These options allow customers to choose additional services and gift options whe
 
 Customized the Shopping Cart page based on the provided HTML design.
 
-**Key Contributions:**
-
-- Implemented the custom Shopping Cart page layout.
-- Integrated the frontend design with existing WooCommerce cart functionality.
-- Customized the cart page structure and styling.
-- Worked on frontend interactions and page presentation.
-- Ensured consistency with the overall website design.
+<table>
+  <tr>
+    <td width="55%" align="center" valign="middle">
+      <img src="./Shopping-Cart.png" alt="Simple Product" width="100%">
+    </td>
+    <td width="45%" valign="middle">
+      <h3>Key Contributions:</h3>
+      <ul>
+        <li>Implemented the custom Shopping Cart page layout.</li>
+        <li>Integrated the frontend design with existing WooCommerce cart functionality.</li>
+        <li>Customized the cart page structure and styling.</li>
+        <li>Worked on frontend interactions and page presentation.</li>
+        <li>Ensured consistency with the overall website design.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ### 3. WooCommerce Checkout Page
 
