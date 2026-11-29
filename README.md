@@ -35,42 +35,56 @@ The product detail page included customized product pricing for plants and plant
 
 Developed a customized product detail page based on the provided HTML design, including product-specific pricing and optional add-on selections.
 
-<table align="center">
+
+<table>
   <tr>
-  <td width="48%">
-  <img src="Product - Simple.png"  alt="Product - Simple"></td>
-  <td width="48%">
-    01. Optional Product Add-ons
-    - Repot My Plant ($5) – Yes / No.
-    - Gift Wrap ($2) – Yes / No.
-    - Include a Gift Card (Free) – Yes / No.
-    - Optional selections associated with the product.
-  </td>
+    <td width="55%" align="center" valign="middle">
+      <img src="./Product%20-%20Simple.png" alt="Simple Product" width="100%">
+    </td>
+    <td width="45%" valign="middle">
+      <h3>01. Optional Product Add-ons</h3>
+      <ul>
+        <li>Repot My Plant ($5) – Yes / No.</li>
+        <li>Gift Wrap ($2) – Yes / No.</li>
+        <li>Include a Gift Card (Free) – Yes / No.</li>
+        <li>Optional selections associated with the product.</li>
+      </ul>
+    </td>
   </tr>
+
   <tr>
-  <td width="48%">
-  <img src="Product - Style Plant.png"  alt="Product - Style Product"></td>
-  <td width="48%">
-    02. Custom Product Detail Page
-    
-    - Separate plant and planter selections.
-    - Customized pricing for plants and planters.
-    - Product options based on plant styles.
-    - Dynamic product information and pricing.
-  </td>
+    <td width="55%" align="center" valign="middle">
+      <img src="./Product%20-%20Style%20Plant.png" alt="Custom Product Detail Page" width="100%">
+    </td>
+    <td width="45%" valign="middle">
+      <h3>02. Custom Product Detail Page</h3>
+      <ul>
+        <li>Separate plant and planter selections.</li>
+        <li>Customized pricing for plants and planters.</li>
+        <li>Product options based on plant styles.</li>
+        <li>Dynamic product information and pricing.</li>
+      </ul>
+    </td>
   </tr>
+
   <tr>
-  <td width="48%">
-  <img src="Product - Gift.png"  alt="Product - Simple"></td>
-  <td width="48%">
-   03. Gift Card Product & Customization
-    
-    - Integrated Ultimate Gift Cards for WooCommerce plugin.
-    - Customized gift card form.
-    - Sender name and email / Receiver name and email / Personalized gift message, for that i update the plugin via function code accordingly.
-  </td>
+    <td width="55%" align="center" valign="middle">
+      <img src="./Product%20-%20Gift.png" alt="Gift Card Product Customization" width="100%">
+    </td>
+    <td width="45%" valign="middle">
+      <h3>03. Gift Card Product & Customization</h3>
+      <ul>
+        <li>Integrated Ultimate Gift Cards for WooCommerce plugin.</li>
+        <li>Customized gift card form.</li>
+        <li>Sender name and email.</li>
+        <li>Receiver name and email.</li>
+        <li>Personalized gift message.</li>
+        <li>Customized plugin functionality through functions.php.</li>
+      </ul>
+    </td>
   </tr>
 </table>
+
 
 **Key Features:**
 
