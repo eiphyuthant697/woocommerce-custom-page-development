@@ -41,7 +41,6 @@ Developed a customized product detail page based on the provided HTML design, in
   <img src="Product - Simple.png"  alt="Product - Simple"></td>
   <td width="48%">
     01. Optional Product Add-ons
-    
     - Repot My Plant ($5) – Yes / No.
     - Gift Wrap ($2) – Yes / No.
     - Include a Gift Card (Free) – Yes / No.
