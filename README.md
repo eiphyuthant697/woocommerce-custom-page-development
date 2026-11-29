@@ -88,7 +88,8 @@ Developed a customized product detail page based on the provided HTML design, in
 - Implemented custom product detail page layouts.
 - Customized product pricing for plants and planters separately, based on product style.
 - Implemented optional product customization selections.
-- Developed Yes/No selection options for additional services.
+- Developed Yes/No selection options for additional services and prices.
+- Customized Gifted Product form and update plugin's functionality by functions.php
 - Customized product information and pricing presentation.
 
 **Product Customization Options:**
