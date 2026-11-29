@@ -1,14 +1,14 @@
-# WordPress & WooCommerce Custom Page Development
+# WordPress & WooCommerce Custom Development
 
-### Custom E-commerce Page Implementation
+### Custom E-commerce Pages & Product Customization
 
 ## 📌 Project Overview
 
-This project involved customizing a WordPress and WooCommerce website by implementing custom page layouts based on provided HTML designs.
+This project involved customizing an existing WordPress and WooCommerce website by implementing custom e-commerce page designs based on provided HTML files.
 
-The main focus was on developing and integrating custom e-commerce pages, particularly the Product Detail (with custom price for combined product) Shopping Cart and Checkout pages, into the existing WordPress and WooCommerce environment.
+The main focus was developing and integrating custom Product Detail, Shopping Cart, and Checkout pages into the existing WooCommerce environment.
 
-The implementation involved working with frontend layouts and integrating them with existing WooCommerce functionality to provide a consistent shopping experience.
+The product detail page included customized product pricing for plants and planters, along with optional product add-ons such as repotting, gift wrapping, and gift cards.
 
 **Project Type:** WordPress / WooCommerce Customization  
 **Platform:** WordPress  
@@ -31,55 +31,94 @@ The implementation involved working with frontend layouts and integrating them w
 
 ## 👨‍💻 My Contributions
 
-### 1. Custom Page Implementation
+### 1. Custom Product Detail Page
 
-- Worked with provided HTML files and frontend designs.
-- Implemented custom page layouts within the WordPress environment.
-- Converted provided HTML structures into WordPress-compatible page templates.
-- Integrated custom layouts with the existing website.
+Developed a customized product detail page based on the provided HTML design, including product-specific pricing and optional add-on selections.
 
-### 2. WooCommerce Cart Page
+**Key Features:**
 
-- Worked on implementing the custom Shopping Cart page layout.
-- Integrated the provided frontend design with WooCommerce cart functionality.
-- Worked on frontend presentation and page interactions.
-- Customized the page structure to match the supplied design requirements.
+- Implemented custom product detail page layouts.
+- Customized product pricing for plants and planters separately, based on product style.
+- Implemented optional product customization selections.
+- Developed Yes/No selection options for additional services.
+- Customized product information and pricing presentation.
+
+**Product Customization Options:**
+
+| Option | Additional Price | Selection |
+|---|---:|---|
+| Repot My Plant | $5 | Yes / No |
+| Gift Wrap | $2 | Yes / No |
+| Include a Gift Card | Free | Yes / No |
+
+These options allow customers to choose additional services and gift options when viewing a product.
+
+### 2. WooCommerce Shopping Cart Page
+
+Customized the Shopping Cart page based on the provided HTML design.
+
+**Key Contributions:**
+
+- Implemented the custom Shopping Cart page layout.
+- Integrated the frontend design with existing WooCommerce cart functionality.
+- Customized the cart page structure and styling.
+- Worked on frontend interactions and page presentation.
+- Ensured consistency with the overall website design.
 
 ### 3. WooCommerce Checkout Page
 
-- Worked on implementing the custom Checkout page layout.
-- Integrated the provided HTML design into the WooCommerce environment.
-- Customized the frontend structure and styling.
-- Worked with existing WooCommerce checkout functionality.
+Implemented the custom Checkout page design within the existing WooCommerce environment.
+
+**Key Contributions:**
+
+- Customized the Checkout page layout.
+- Integrated the provided HTML design with WooCommerce checkout functionality.
+- Customized frontend structure and styling.
+- Worked with existing checkout functionality.
+- Improved the consistency of the checkout user interface.
 
 ### 4. Frontend Development
 
-- Implemented HTML structures and CSS styling.
-- Customized frontend layouts based on provided designs.
-- Used JavaScript and jQuery for frontend interactions where required.
-- Worked on improving the consistency of the user interface.
+- Converted provided HTML designs into WordPress-compatible page layouts.
+- Implemented custom HTML structures and CSS styling.
+- Used JavaScript and jQuery for frontend interactions.
+- Integrated custom frontend layouts with existing WooCommerce functionality.
+- Worked on UI improvements based on project requirements.
 
 ---
 
-## ⚙️ Key Areas
+## ⚙️ Key Features
 
-- WordPress page customization.
-- WooCommerce Cart page implementation.
-- WooCommerce Checkout page implementation.
-- Custom HTML template integration.
-- CSS styling and frontend customization.
-- JavaScript and jQuery interactions.
-- Integration with existing WooCommerce functionality.
+- Custom WooCommerce Product Detail Page.
+- Customized plant and planter pricing.
+- Optional product add-on selections.
+- Repotting service selection.
+- Gift wrapping option.
+- Gift card selection.
+- Custom Shopping Cart page.
+- Custom Checkout page.
+- HTML template integration.
+- Frontend customization and interactions.
 
 ---
 
 ## 📸 Project Screenshots
 
-### Shopping Cart Page
+### 1. Product Detail Page
+
+Showcase the customized product page, including product pricing and additional customization options.
+
+![Custom Product Detail Page](screenshots/product-detail-page.png)
+
+### 2. Shopping Cart Page
+
+Showcase the customized shopping cart layout and product information.
 
 ![WooCommerce Cart Page](screenshots/cart-page.png)
 
-### Checkout Page
+### 3. Checkout Page
+
+Showcase the customized checkout layout and customer information fields.
 
 ![WooCommerce Checkout Page](screenshots/checkout-page.png)
 
@@ -90,11 +129,12 @@ The implementation involved working with frontend layouts and integrating them w
 Through this project, I gained practical experience in:
 
 - Integrating provided HTML designs into WordPress.
-- Understanding WooCommerce page structure and functionality.
-- Customizing e-commerce frontend layouts.
-- Working with PHP-based WordPress environments.
-- Integrating custom frontend designs with existing e-commerce functionality.
-- Understanding the relationship between frontend presentation and WooCommerce functionality.
+- Customizing WooCommerce product detail pages.
+- Working with product-specific pricing and customization options.
+- Implementing optional product add-on selections.
+- Customizing WooCommerce Cart and Checkout pages.
+- Integrating frontend designs with existing e-commerce functionality.
+- Working with PHP, JavaScript, and jQuery in a WordPress environment.
 
 ---
 
