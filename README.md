@@ -6,7 +6,7 @@
 
 This project involved customizing a WordPress and WooCommerce website by implementing custom page layouts based on provided HTML designs.
 
-The main focus was on developing and integrating custom e-commerce pages, particularly the Shopping Cart and Checkout pages, into the existing WordPress and WooCommerce environment.
+The main focus was on developing and integrating custom e-commerce pages, particularly the Product Detail (with custom price for combined product) Shopping Cart and Checkout pages, into the existing WordPress and WooCommerce environment.
 
 The implementation involved working with frontend layouts and integrating them with existing WooCommerce functionality to provide a consistent shopping experience.
 
