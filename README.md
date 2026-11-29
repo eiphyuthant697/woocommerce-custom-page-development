@@ -35,17 +35,19 @@ The product detail page included customized product pricing for plants and plant
 
 Developed a customized product detail page based on the provided HTML design, including product-specific pricing and optional add-on selections.
 
-<p align="center">
-  <img src="Product - Simple.png" width="48%" alt="Product - Simple">
-  <p width="48%">
+<table align="center">
+  <tr>
+  <td width="48%">
+  <img src="Product - Simple.png"  alt="Product - Simple"></td>
+  <td width="48%">
     **01. Custom Product Detail Page**
     - Custom product page design.
     - Separate plant and planter selections.
     - Customized pricing for plants and planters.
     - Product options based on plant styles.
     - Dynamic product information and pricing.
-  </p>
-  </p>
+  </td>
+  </tr>
   <div align="center">
   <img src="Product - Style Plant.png" width="33%" alt="Product - Style Plant">
   <img src="Product - Gift.png" width="33%" alt="Product - Gift">
