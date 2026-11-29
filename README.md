@@ -117,7 +117,7 @@ Customized the Shopping Cart page based on the provided HTML design.
         <li>Implemented the custom Shopping Cart page layout.</li>
         <li>Integrated the frontend design with existing WooCommerce cart functionality.</li>
         <li>Customized the cart page structure and styling.</li>
-        <li>Worked on frontend interactions and page presentation.</li>
+        <li>Update Woocommerce functions according to be with cart page design.</li>
         <li>Ensured consistency with the overall website design.</li>
       </ul>
     </td>
@@ -128,13 +128,23 @@ Customized the Shopping Cart page based on the provided HTML design.
 
 Implemented the custom Checkout page design within the existing WooCommerce environment.
 
-**Key Contributions:**
-
-- Customized the Checkout page layout.
-- Integrated the provided HTML design with WooCommerce checkout functionality.
-- Customized frontend structure and styling.
-- Worked with existing checkout functionality.
-- Improved the consistency of the checkout user interface.
+<table>
+  <tr>
+    <td width="55%" align="center" valign="middle">
+      <img src="./Checkout.png" alt="Simple Product" width="100%">
+    </td>
+    <td width="45%" valign="middle">
+      <h3>Key Contributions:</h3>
+      <ul>
+        <li>Customized the Checkout page layout.</li>
+        <li>Integrated the provided HTML design with WooCommerce checkout functionality.</li>
+        <li>Customized frontend structure and styling.</li>
+        <li>Update Woocommerce functions according to be with checkout page design.</li>
+        <li>Improved the consistency of the checkout user interface.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ### 4. Frontend Development
 
