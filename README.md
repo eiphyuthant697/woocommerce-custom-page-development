@@ -6,7 +6,7 @@
 
 This project involved customizing an existing WordPress and WooCommerce website by implementing custom e-commerce page designs based on provided HTML files.
 
-The main focus was developing and integrating custom Product Detail, Shopping Cart, and Checkout pages into the existing WooCommerce environment.
+The main focus was developing and integrating custom Product Detail, Shopping Cart, Checkout and thankyou pages and all mail content into the existing WooCommerce environment.
 
 The product detail page included customized product pricing for plants and planters, along with optional product add-ons such as repotting, gift wrapping, and gift cards.
 
