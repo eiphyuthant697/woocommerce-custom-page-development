@@ -166,30 +166,10 @@ Implemented the custom Checkout page design within the existing WooCommerce envi
 - Gift card selection.
 - Custom Shopping Cart page.
 - Custom Checkout page.
+- Custom Thankyou page.
+- Custom all woocommerce mail content and account pages too.
 - HTML template integration.
 - Frontend customization and interactions.
-
----
-
-## 📸 Project Screenshots
-
-### 1. Product Detail Page
-
-Showcase the customized product page, including product pricing and additional customization options.
-
-![Custom Product Detail Page](screenshots/product-detail-page.png)
-
-### 2. Shopping Cart Page
-
-Showcase the customized shopping cart layout and product information.
-
-![WooCommerce Cart Page](screenshots/cart-page.png)
-
-### 3. Checkout Page
-
-Showcase the customized checkout layout and customer information fields.
-
-![WooCommerce Checkout Page](screenshots/checkout-page.png)
 
 ---
 
@@ -197,11 +177,11 @@ Showcase the customized checkout layout and customer information fields.
 
 Through this project, I gained practical experience in:
 
-- Integrating provided HTML designs into WordPress.
+- Integrating provided HTML designs into WordPress as usual.
 - Customizing WooCommerce product detail pages.
 - Working with product-specific pricing and customization options.
 - Implementing optional product add-on selections.
-- Customizing WooCommerce Cart and Checkout pages.
+- Customizing WooCommerce Cart and Checkout pages and all other pages.
 - Integrating frontend designs with existing e-commerce functionality.
 - Working with PHP, JavaScript, and jQuery in a WordPress environment.
 
@@ -222,8 +202,8 @@ Original client source code, private configurations, credentials, and confidenti
 PHP Developer | WordPress Developer | Web Developer
 
 - GitHub: [@eiphyuthant697](https://github.com/eiphyuthant697)
-- Portfolio: [My Portfolio](YOUR_PORTFOLIO_URL)
-- LinkedIn: [My LinkedIn](YOUR_LINKEDIN_URL)
+- Portfolio: [My Portfolio](https://eiphyuthant697.github.io/profolio/)
+- LinkedIn: [My LinkedIn]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/ei-phyu-thant-21181837a))
 
 ---
 
